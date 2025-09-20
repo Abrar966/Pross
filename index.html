@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Abrar Hashmi - Portfolio</title>
+  <style>
+    body { margin:0; font-family:Arial, sans-serif; background:#0a0a0a; color:#fff; overflow-x:hidden; }
+    header { text-align:center; padding:60px 20px; background:linear-gradient(135deg,#1a1a1a,#111); }
+    header h1 { font-size:3rem; animation:fadeInDown 2s ease; }
+    header p { font-size:1.2rem; opacity:0.8; animation:fadeInUp 2s ease; }
+    section { padding:80px 20px; max-width:1000px; margin:auto; }
+    h2 { font-size:2.2rem; margin-bottom:20px; text-align:center; position:relative; }
+    h2::after { content:""; width:60px; height:4px; background:#f39c12; display:block; margin:10px auto; border-radius:2px; }
+    .skills { display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:20px; }
+    .skill { background:#1c1c1c; padding:20px; border-radius:12px; text-align:center; transition:transform 0.3s; }
+    .skill:hover { transform:translateY(-10px); }
+    .projects { display:grid; grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); gap:20px; }
+    .project { position:relative; overflow:hidden; border-radius:12px; }
+    .project img { width:100%; display:block; transition:transform 0.5s; }
+    .project:hover img { transform:scale(1.1); }
+    .project .overlay { position:absolute; top:0; left:0; right:0; bottom:0; background:rgba(0,0,0,0.7); display:flex; align-items:center; justify-content:center; opacity:0; transition:opacity 0.4s; }
+    .project:hover .overlay { opacity:1; }
+    footer { text-align:center; padding:30px; background:#111; }
+    @keyframes fadeInDown { from{opacity:0; transform:translateY(-30px);} to{opacity:1; transform:translateY(0);} }
+    @keyframes fadeInUp { from{opacity:0; transform:translateY(30px);} to{opacity:1; transform:translateY(0);} }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Abrar Hashmi</h1>
+    <p>Creative Developer | Designer | Innovator</p>
+  </header>
+
+  <section id="about">
+    <h2>About Me</h2>
+    <p>Hello! I am Abrar Hashmi, a passionate developer and designer who loves creating modern, animated, and professional websites with unique effects. I specialize in building user-friendly web experiences that stand out.</p>
+  </section>
+
+  <section id="skills">
+    <h2>Skills</h2>
+    <div class="skills">
+      <div class="skill"><h3>HTML5 & CSS3</h3><p>Responsive and modern UI design</p></div>
+      <div class="skill"><h3>JavaScript</h3><p>Interactive and dynamic effects</p></div>
+      <div class="skill"><h3>Python</h3><p>Automation & Backend development</p></div>
+      <div class="skill"><h3>Graphic Design</h3><p>Creative visuals & branding</p></div>
+    </div>
+  </section>
+
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="projects">
+      <div class="project">
+        <img src="https://via.placeholder.com/400x250" alt="Project 1">
+        <div class="overlay"><p>Project 1 - Portfolio Website</p></div>
+      </div>
+      <div class="project">
+        <img src="https://via.placeholder.com/400x250" alt="Project 2">
+        <div class="overlay"><p>Project 2 - E-commerce Store</p></div>
+      </div>
+      <div class="project">
+        <img src="https://via.placeholder.com/400x250" alt="Project 3">
+        <div class="overlay"><p>Project 3 - AI Web App</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <p style="text-align:center;">Let's work together! Email me at <a href="mailto:abrar@example.com" style="color:#f39c12;">abrar@example.com</a></p>
+  </section>
+
+  <footer>
+    <p>© 2025 Abrar Hashmi. All Rights Reserved.</p>
+  </footer>
+</body>
+</html>
